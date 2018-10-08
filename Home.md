@@ -1,1 +1,1 @@
-Welcome to the places wiki!
+Témalaboratórium feladat
