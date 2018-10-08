@@ -16,11 +16,11 @@ Forrás: https://hu.wikipedia.org/wiki/Apache_Maven
 _JUnit egy egységteszt keretrendszer Java programozási nyelvhez._
 
 **Tipikus konvenciók:**
-Test class name: [Unit_name]Test
-Test method name:
-[Method]_[StateUnderTest]_[ExpectedBehavior]
-[Method]_[WhatItDoes]_[IfTheseConditionsApply]
-[TheFunctionalityUnderTest]
+* Test class name: [Unit_name]Test
+* Test method name:
+  * [Method]_[StateUnderTest]_[ExpectedBehavior]
+  * [Method]_[WhatItDoes]_[IfTheseConditionsApply]
+  * [TheFunctionalityUnderTest]
 
 **JUnit annotációk:**
 * @Test: Definition of a test method
