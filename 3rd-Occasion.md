@@ -1,2 +1,2 @@
-# Week 5, 1-Oct
+# Week 5, 1-oct
 ## 2018
