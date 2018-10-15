@@ -10,6 +10,7 @@ Függőségek telepítése: SUCCES
 
 ### Jenkins
 Jenkins telepítése Windowsra
+
 http://localhost:8080/ Webes felület
 
 ![image](https://user-images.githubusercontent.com/36475822/46924186-48952700-d022-11e8-884f-c7841c08e2c2.png)
