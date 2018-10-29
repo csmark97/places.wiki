@@ -21,7 +21,9 @@
 * Néhány alap command
 
 A letöltött docker image-ek listázása --> `docker image ls` 
+
 Containerek listázása --> `docker container ls --all`
+
 Help --> > docker --help
 
 ![image](https://user-images.githubusercontent.com/36475822/47649330-3fa56900-db7d-11e8-9a21-7f864a757c4d.png)
