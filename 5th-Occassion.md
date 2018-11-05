@@ -34,10 +34,12 @@ Nem a Places alkalmazást használtam hozzá, hanem a Docker hivatalos oldalán 
 
 * Build: 
 `docker build -t friendlyhello .` 
+
 ![image](https://user-images.githubusercontent.com/36475822/47972105-fc755980-e098-11e8-94a8-b673c7c82836.png)
 
 * Run:
 `docker run -p 4000:80 friendlyhello`
+
 ![image](https://user-images.githubusercontent.com/36475822/47972123-3e9e9b00-e099-11e8-9f72-01f1e7cfdd5f.png)
 
 A run parancs után a localhost:4000-en fut a program.
