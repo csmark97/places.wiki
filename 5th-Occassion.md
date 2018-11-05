@@ -27,3 +27,22 @@ Containerek listázása --> `docker container ls --all`
 Help --> > docker --help
 
 ![image](https://user-images.githubusercontent.com/36475822/47649330-3fa56900-db7d-11e8-9a21-7f864a757c4d.png)
+
+### Build és run kipróbálása példaprogrammal (python)
+
+Nem a Places alkalmazást használtam hozzá, hanem a Docker hivatalos oldalán is megtalálható 'friendlyhello' programot használtam. 
+
+* Build: 
+`docker build -t friendlyhello .` 
+![image](https://user-images.githubusercontent.com/36475822/47972105-fc755980-e098-11e8-94a8-b673c7c82836.png)
+
+* Run:
+`docker run -p 4000:80 friendlyhello`
+![image](https://user-images.githubusercontent.com/36475822/47972123-3e9e9b00-e099-11e8-9f72-01f1e7cfdd5f.png)
+
+A run parancs után a localhost:4000-en fut a program.
+
+![image](https://user-images.githubusercontent.com/36475822/47972130-5b3ad300-e099-11e8-94a0-4a8ee6467302.png)
+
+* Leállítás:
+![image](https://user-images.githubusercontent.com/36475822/47972153-9f2dd800-e099-11e8-9544-d983c96b55f8.png)
