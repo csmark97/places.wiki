@@ -47,6 +47,7 @@ A run parancs után a localhost:4000-en fut a program.
 ![image](https://user-images.githubusercontent.com/36475822/47972130-5b3ad300-e099-11e8-94a0-4a8ee6467302.png)
 
 * Leállítás:
+
 ![image](https://user-images.githubusercontent.com/36475822/47972153-9f2dd800-e099-11e8-9544-d983c96b55f8.png)
 
 * Segítség:
