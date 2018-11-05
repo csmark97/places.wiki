@@ -48,3 +48,7 @@ A run parancs után a localhost:4000-en fut a program.
 
 * Leállítás:
 ![image](https://user-images.githubusercontent.com/36475822/47972153-9f2dd800-e099-11e8-9544-d983c96b55f8.png)
+
+* Segítség:
+
+https://docs.docker.com/get-started/part2/#run-the-app
