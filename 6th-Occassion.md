@@ -6,7 +6,7 @@
 
 ![image](https://user-images.githubusercontent.com/36475822/47972473-e9648880-e09c-11e8-87a2-83304e1c5993.png)
 
-Az előző doksiban elkészített Hello World pythonos webalkalmazást telepítem ki Elastic Beanstalk docker platformjának segítségével.
+Az előző doksiban bemutatott Hello World pythonos webalkalmazást telepítem ki Elastic Beanstalk docker platformjának segítségével.
 
 ![image](https://user-images.githubusercontent.com/36475822/47973501-02713780-e0a5-11e8-9a49-0169aa668904.png)
 
