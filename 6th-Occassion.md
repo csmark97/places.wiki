@@ -12,6 +12,6 @@ Az előző doksiban elkészített Hello World pythonos webalkalmazást telepíte
 
 A helloworld program sikeresen fut.
 
-Ezután leállítás:
+Ezután :
 
 ![image](https://user-images.githubusercontent.com/36475822/47973687-10738800-e0a6-11e8-80be-fbb22ebb26ac.png)
